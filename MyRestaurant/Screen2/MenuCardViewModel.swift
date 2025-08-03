@@ -1,11 +1,11 @@
 //
-//  CartViewModel.swift
+//  MenuCardViewModel.swift
 //  MyRestaurant
 //
 //  Created by RAM JI DUBEY on 02/08/25.
 //
 
-final class CartViewModel {
+final class MenuCardViewModel {
     
     private let cuisine: Cuisine
     var reloadUI: (() -> Void)?

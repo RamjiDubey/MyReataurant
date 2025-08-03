@@ -10,9 +10,9 @@ import UIKit
 final class CartViewController: UIViewController, UICollectionViewDelegate {
     
     private let scrollView = UIScrollView()
-    private let viewModel: CartViewModel
+    private let viewModel: MenuCardViewModel
     
-    init(viewModel: CartViewModel) {
+    init(viewModel: MenuCardViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)
     }
